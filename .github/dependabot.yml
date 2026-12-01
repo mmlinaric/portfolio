@@ -1,6 +1,6 @@
 version: 2
 updates:
-  # Base images (hugomods/hugo, nginxinc/nginx-unprivileged): new versions as PRs.
+  # Base images (hugomods/hugo, ghcr.io/nginx/nginx-unprivileged): new versions as PRs.
   # Patch rebuilds of the same tags come from the weekly workflow run.
   - package-ecosystem: docker
     directory: /
